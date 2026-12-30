@@ -1,5 +1,8 @@
 # Real-Time ETL Pipeline & Data Warehouse
 
+![Real-Time ETL Pipeline dashboard](assets/dashboard.webp)
+
+
 A streaming ETL pipeline that collects business events from **different sources**
 (web store, mobile app, POS terminals, CRM), cleans and deduplicates them in
 real time, and centralizes them in a PostgreSQL data warehouse for immediate
