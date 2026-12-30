@@ -1,0 +1,6 @@
+# Only needed for the full Kafka/Spark/Postgres stack.
+# The local demo (src/demo.py) runs on the Python standard library alone.
+kafka-python>=2.0
+pyspark>=3.5
+psycopg2-binary>=2.9
+apache-airflow>=2.9
